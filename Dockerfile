@@ -1,6 +1,6 @@
 # Built by GoReleaser, which places each platform's binaries under
 # $TARGETPLATFORM in the build context.
-FROM alpine:3.24
+FROM alpine:3.25
 
 ARG TARGETPLATFORM
 COPY $TARGETPLATFORM/coaxd $TARGETPLATFORM/coax $TARGETPLATFORM/fwextract /usr/bin/
